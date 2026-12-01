@@ -139,6 +139,36 @@
         width: 100%;
       }
     }
+    .month {
+    font-family: "Times New Roman", Times, serif;
+    margin-bottom: 20px;
+    }
+    
+    .month summary {
+        color: red;
+        font-weight: bold;
+        font-size: 1.5em;
+        cursor: pointer;
+    }
+    
+    .event.member {
+        color: black;
+        margin: 15px 0;
+    }
+    
+    .event.public {
+        color: green;
+    }
+    
+    .event-title {
+        font-weight: bold;
+    }
+    
+    .meeting-details {
+        margin: 8px 0 15px 20px;
+        color: black;
+        line-height: 1.5;
+    }
   </style>
 </head>
 
@@ -202,17 +232,15 @@
    <i><b>Observing guides for the novice and advanced amateur</b></i>- Jeff Swick
 </div>
 -->
-<details>
-    <summary style="color: red;">June</summary>
+<details class="month">
+    <summary>JUNE</summary>
 
-    <p>
-        <strong>June 13</strong> - Observer's Group Night at the
-        Sleaford Observatory
+    <p class="event">
+        <span class="member">June 13 - Observer's Group Night at the Sleaford Observatory</span>
     </p>
 
-    <p class="general-meeting">
-        <strong>June 15</strong> - RASC General Meeting -
-        Hybrid: In-person U of S Observatory & Online
+    <p class="event">
+        <span class="public">June 15 - RASC General Meeting - Hybrid: In-person U of S Observatory & Online</span>
     </p>
 
     <div class="meeting-details">
