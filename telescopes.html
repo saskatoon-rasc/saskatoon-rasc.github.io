@@ -15,84 +15,7 @@
       font-family: Arial, Helvetica, sans-serif;
     }
 
-    /* NAVIGATION STYLES */
-    nav {
-      background-color: #000;
-      border-bottom: 2px solid #444;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-    }
-
-    .nav-container {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 10px 20px;
-    }
-
-    .menu-toggle {
-      display: flex;
-      align-items: center;
-      cursor: pointer;
-      color: #fff;
-      font-size: 22px;
-    }
-
-    .menu-toggle span {
-      margin-left: 10px;
-      font-size: 20px;
-      font-weight: bold;
-    }
-
-    .nav-links {
-      display: none;
-      flex-direction: column;
-      background-color: #111;
-      width: 100%;
-      text-align: center;
-    }
-
-    .nav-links a {
-      color: #fff;
-      text-decoration: none;
-      padding: 15px;
-      font-size: 18px;
-      border-top: 1px solid #333;
-    }
-
-    .nav-links a:hover {
-      background-color: #333;
-    }
-
-    .nav-links a.active {
-      text-decoration: underline;
-      font-weight: bold;
-    }
-
-    /* Desktop layout */
-    @media (min-width: 768px) {
-      .menu-toggle {
-        display: none;
-      }
-
-      .nav-links {
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
-        background: none;
-        width: auto;
-      }
-
-      .nav-links a {
-        border: none;
-        margin: 0 10px;
-      }
-
-      .nav-links a:hover {
-        text-decoration: underline;
-      }
-    }
+    
 
     /* CONTENT STYLING */
     .content {
@@ -145,24 +68,8 @@
 <body>
 
   <!-- Responsive Navigation Menu -->
-  <nav>
-    <div class="nav-container">
-      <div class="menu-toggle" onclick="toggleMenu()">
-        ☰ <span>Menu</span>
-      </div>
-    </div>
-    <div class="nav-links" id="navLinks">
-      <a href="index.html">Home</a>
-      <a href="about_rasc.html">About</a>
-      <a href="executive.html">Executive</a>
-      <a href="activities.html">Activities</a>
-      <a href="newsletters.html">Newsletters</a>
-      <a href="clearsky.html">Clear Sky</a>
-      <a href="link.html">Links</a>
-      <a href="https://sssp.saskatoon.rasc.ca/" target="_blank">Star Party</a>
-      <a href="telescopes.html" class="active">Telescopes</a>
-    </div>
-  </nav>
+  <div id="menu"></div>
+  <script src="/menu.js"></script>
 
   <!-- Page Content -->
   <div class="content">
